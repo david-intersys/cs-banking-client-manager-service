@@ -14,3 +14,7 @@ target/
 *.class
 *.classpath
 .project
+
+# Environment Variables
+.env
+
