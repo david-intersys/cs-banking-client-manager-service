@@ -1,0 +1,16 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+# Java
+*.class
+*.classpath
+.project
